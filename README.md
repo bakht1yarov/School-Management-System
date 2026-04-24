@@ -1,2 +1,6 @@
 # School-Management-System
-Educational management system dashboard built with React.
+
+🚀 **Description**: Educational management system dashboard built with React.
+💻 **Built with**: JavaScript
+
+*Avtomatik tarzda yaratilgan!*
